@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pachisi — Indiens spel som blev Fia med knuff</title>
+<meta name="description" content="Pachisi kommer från Indien och är Fia med knuffs förfader. Kasta snäckor, gå runt korset och hem till mitten – och knuffa hem Kotten. Lär dig steg för steg, spela mot Kotten eller upp till fyra på samma skärm. Svenska, fungerar offline.">
+<meta name="theme-color" content="#f4e4d4">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="canonical" href="https://pachisi.skolappar.org/">
+<meta property="og:title" content="Pachisi — Indiens spel som blev Fia med knuff">
+<meta property="og:description" content="Kasta snäckor och gå runt korset – pachisi från Indien, spelet som blev Fia med knuff. Spela mot Kotten.">
+<meta property="og:url" content="https://pachisi.skolappar.org/">
+<meta property="og:image" content="https://pachisi.skolappar.org/delningsbild.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="bas.css">
+<style>
+  :root { --bak: #f4e4d4; --accent: #b3332e; --mjuk: #f6d6cf; }
+</style>
+</head>
+<body>
+<main id="start">
+  <header class="topp">
+    <img src="kotten/hej-utan.svg" alt="Kotten">
+    <div><h1>Pachisi</h1><p class="under">Spelet från Indien som blev Fia med knuff</p></div>
+  </header>
+  <button id="minikarta" class="minikarta" type="button" aria-label="Var kommer spelet ifrån?"></button>
+  <div id="valen"></div>
+  <nav class="meny" aria-label="Välj hur du vill spela">
+    <button class="stor huvud" type="button" data-lage="lar">Lär dig spelet <small>steg för steg</small></button>
+    <button class="stor" type="button" data-lage="kotten">Spela mot Kotten</button>
+    <div class="valgrupp"><h2>Hur svår ska Kotten vara?</h2><div class="segment" id="nivaer"></div></div>
+    <button class="stor" type="button" data-lage="tva">Spela flera <small>på samma skärm</small></button>
+  </nav>
+  <div id="valen2"></div>
+  <details class="vuxen">
+    <summary>För dig som är vuxen</summary>
+    <p><b>Pachisi</b> (pachīsī) är ett kapplöpningsspel från Indien som spelas på ett korsformat tygbräde med snäckor i stället för tärning. Det är förfader till Ludo och till Fia med knuff.</p>
+    <p>Barnet tränar att räkna, sannolikhet med snäckor och att välja vilken pjäs som ska gå. Kotten finns i tre nivåer, och två till fyra kan spela på samma skärm. Inga konton, ingen reklam, inget barns data lämnar enheten.</p>
+    <p><a href="larare.html">Till lärarsidan</a> – regler, vad spelet tränar, Lgr22 och källor.</p>
+  </details>
+  <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+</main>
+<section id="spel" hidden aria-label="Spelet">
+  <header class="spelhuvud">
+    <button id="tillMeny" type="button" aria-label="Till menyn">‹ Meny</button>
+    <div id="status" aria-live="polite"></div>
+    <button id="oppnaRam" type="button" aria-label="Var kommer spelet ifrån?"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </header>
+  <div id="coach" hidden><span class="coach-steg"></span><p class="coach-text"></p><button type="button"></button></div>
+  <div id="prat"><img src="kotten/hej-utan.svg" alt="Kotten"><p id="bubbla" aria-live="polite"></p></div>
+  <div id="bord"></div>
+  <div id="kontroll"></div>
+</section>
+<div id="ramlager" class="lager" hidden role="dialog" aria-modal="true" aria-label="Var kommer spelet ifrån?"><div class="kort ramkort"></div></div>
+<div id="slut" class="lager" hidden role="dialog" aria-modal="true" aria-label="Spelet är slut"><div class="kort"></div></div>
+<script src="kotten.js"></script>
+<script src="sma-ljud.js"></script>
+<script src="ram.js"></script>
+<script src="info.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

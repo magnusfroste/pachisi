@@ -1,0 +1,25 @@
+{
+  "name": "Pachisi",
+  "short_name": "Pachisi",
+  "description": "Kasta snäckor och gå runt korset – pachisi från Indien, spelet som blev Fia med knuff. Spela mot Kotten.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4e4d4",
+  "theme_color": "#f4e4d4",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
