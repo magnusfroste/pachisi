@@ -311,8 +311,11 @@
     var q = pt.matrixTransform(ctm.inverse()), bast = null, bd = 70;
     lagliga().forEach(function (m) {
       if (lar && lar.mal && lar.mal.indexOf(m.fran) < 0) return;
+      /* a tap near the piece or near its marked target square both count:
+         on a phone a square is under 20 px, so the target is easier to hit */
       var f = m.fran < 0 ? xy(MITTEN[S.sater[S.tur]]) : xy(cell(S.sater[S.tur], m.fran));
-      var d = Math.hypot(f.x - q.x, f.y - q.y);
+      var t = m.till < HEM ? xy(cell(S.sater[S.tur], m.till)) : f;
+      var d = Math.min(Math.hypot(f.x - q.x, f.y - q.y), Math.hypot(t.x - q.x, t.y - q.y));
       if (d < bd) { bd = d; bast = m.fran; }
     });
     return bast;
