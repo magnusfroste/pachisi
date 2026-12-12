@@ -1,10 +1,18 @@
 # Pachisi
 
-**Pachisi** (pachīsī), kapplöpningsspelet från Indien som blev Ludo och Fia med knuff — i serien *Världens spel*
-på skolappar.org. Korsformat tygbräde, sex snäckor i stället för tärning. Lär dig steg för steg, spela mot
-Kotten (Snäll, Klurig, Mästare) eller två till fyra på samma skärm. Kort spel (2 pjäser) eller hela (4).
+Pachisi kommer från Indien och är Fia med knuffs förfader. Kasta snäckor, gå runt korset och hem till mitten – och knuffa hem Kotten. Lär dig steg för steg, spela mot Kotten eller upp till fyra på samma skärm. Svenska, fungerar offline.
 
-Adress när den publiceras: `https://pachisi.skolappar.org/`.
+![Pachisi](https://www.skolappar.org/images/27caaede59cdbeb8ea73dfc5d9c7e322.png)
+
+**Spela:** https://pachisi.skolappar.org · **På Skolappar:** [skolappar.org/app/pachisi](https://www.skolappar.org/app/pachisi) · öppen källkod (MIT)
+
+## Läroplanen
+
+Pachisi är gjord efter svensk läroplan (Lgr22) men är ännu inte kopplad till ett visst centralt innehåll på Skolappar.
+
+## Om Skolappar
+
+Pachisi är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Pachisi körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Regler (så som appen spelar dem)
 
@@ -51,3 +59,13 @@ Inga beroenden, inget byggsteg, inga anrop utanför appen när den körs. Inga r
 Texten, reglerna och koden skrevs med AI när spelet byggdes och ligger färdiga i appen. Kotten är vanlig
 programkod i webbläsaren, inte en AI-tjänst. Inget skickas till någon AI när barnet spelar, inget barns data
 lämnar enheten och barnet kan därför aldrig få ett oväntat svar.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
